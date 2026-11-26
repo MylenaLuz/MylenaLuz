@@ -1,27 +1,24 @@
-✨ **Hello, world! I'm Mylena, but you can call me My!** ✨
+# Hi, I'm Mylena 👋
 
+Front-end focused developer who likes turning ideas into clean, intuitive interfaces. Based in Brazil 🇧🇷, currently at PsyMeet.
 
-💻 Developer | Creative | Passionate about Technology
+## 🛠️ Tech
 
-🚀 I love turning ideas into code and creating solutions.
+**Languages:** JavaScript · TypeScript · Java · Python
 
-🎨 I have a special eye for UI/UX and love intuitive design.
+**Front-end:** React · Next.js · Tailwind CSS · HTML/CSS
 
-🌸 **A little bit about me**:
+**Back-end & data:** Node.js · NestJS · MongoDB
 
+**Currently exploring:** Mobile development
 
-💡 Favorite languages: JavaScript and Java have my heart! ❤️
+## 🚀 Featured projects
 
-🎨 Tech Stack: React, Node.js
+- [Hub de Front-end](https://github.com/MylenaLuz/Hub-de-Front-end) – educational platform teaching HTML, CSS and front-end fundamentals through real projects
+- [Chronos Pomodoro](https://github.com/MylenaLuz/chronos-pomodoro) – Pomodoro timer built with React 19, Next.js 15, TypeScript and NestJS
+- [Mães Patas](https://github.com/MylenaLuz/M-es-Patas) – pet adoption landing page with gallery and form
+- [AI Sentiment Dashboard](https://github.com/MylenaLuz/ai-sentiment-dashboard) – dashboard for sentiment analysis with a Python backend
 
-🔥 Curious about Mobile Development
+## 📫 Let's connect
 
-🌎 I believe technology is changing the world as we know it, and I want to be part of it!
-
-
-📫 Let’s connect! You can find me at the links below: 🔗
-
-[💼 LinkedIn](https://www.linkedin.com/in/mylena-luz-733017176/) | [📲 WhastApp](https://wa.me/5541988247728) | [📧 E-mail](mailto:mylenadaluzalves@gmail.com)
-
-💖 "Code like a girl!" 👩‍💻✨
-
+[LinkedIn](https://www.linkedin.com/in/mylena-luz-733017176) · [Portfolio](https://portfolio-orcin-mu-hhdplekj40.vercel.app)
