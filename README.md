@@ -21,4 +21,4 @@ Front-end focused developer who likes turning ideas into clean, intuitive interf
 
 ## 📫 Let's connect
 
-[LinkedIn](https://www.linkedin.com/in/mylena-luz-733017176) · [Portfolio](https://portfolio-orcin-mu-hhdplekj40.vercel.app)
+[LinkedIn](https://www.linkedin.com/in/mylena-luz-733017176) · [Portfolio](https://portfolio-orcin-mu-hhdplekj40.vercel.app) · [E-mail](mailto:mylenadaluzalves@gmail.com)
