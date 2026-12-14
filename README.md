@@ -1,6 +1,6 @@
 # Hi, I'm Mylena 👋
 
-Front-end focused developer who likes turning ideas into clean, intuitive interfaces. Based in Brazil 🇧🇷, currently at PsyMeet.
+Full Stack developer who likes turning ideas into clean, intuitive interfaces. Based in Brazil 🇧🇷, currently at VinilSul.
 
 ## 🛠️ Tech
 
